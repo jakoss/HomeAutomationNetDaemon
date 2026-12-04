@@ -3,7 +3,7 @@
   "isRoot": true,
   "tools": {
     "netdaemon.hassmodel.codegen": {
-      "version": "26.43.1",
+      "version": "26.48.0",
       "commands": [
         "nd-codegen"
       ],
